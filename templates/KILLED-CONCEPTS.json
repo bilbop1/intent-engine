@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "required_fields": [
+    "concept_id",
+    "sha256",
+    "reason",
+    "rejected_at",
+    "scope",
+    "reopen_authority"
+  ],
+  "rejected": [],
+  "policy": "Block concept or digest match. Hold on missing or malformed data. Preserve prior decisions."
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "required_fields": [
+    "id",
+    "opened_at",
+    "decision",
+    "reason",
+    "scope",
+    "next_local_action",
+    "status",
+    "closed_evidence"
+  ],
+  "open": [],
+  "closed": []
+}
